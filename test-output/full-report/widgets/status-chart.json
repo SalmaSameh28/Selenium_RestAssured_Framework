@@ -1,0 +1,1 @@
+[{"uid":"430da70b2be05e45","name":"verifyProductDetailsTCWithoutLogin","time":{"start":1782183342810,"stop":1782183360569,"duration":17759},"status":"passed","severity":"normal"},{"uid":"723233fd518f9985","name":"verifyReviewMessageTCWithoutLogin","time":{"start":1782183378589,"stop":1782183382364,"duration":3775},"status":"passed","severity":"normal"}]

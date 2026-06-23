@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","17759","verifyProductDetailsTCWithoutLogin","Default Suite","2026-06-23","passed","2026-06-23","com.automationexercises.tests.ui.ProductDetailsTest","Project Automation","com.automationexercises.tests.ui.ProductDetailsTest","verifyProductDetailsTCWithoutLogin"
+"","3775","verifyReviewMessageTCWithoutLogin","Default Suite","2026-06-23","passed","2026-06-23","com.automationexercises.tests.ui.ProductDetailsTest","Project Automation","com.automationexercises.tests.ui.ProductDetailsTest","verifyReviewMessageTCWithoutLogin"
